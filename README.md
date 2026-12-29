@@ -215,6 +215,7 @@ Everyone hates creating an account just to convert a file or remove a background
 | [DevBench](https://www.devbench.co.in/) | 190+ free browser developer tools for JSON, JWT, regex, hashing and PDFs, no sign-up, nothing uploaded |
 | [/slashutils](https://slashutils.com) | 70+ free browser tools for PDFs, finance, dev secrets and documents that run 100% locally, no sign-up, no uploads, works offline |
 | [WithCalculator](https://withcalculator.com/) | Free browser calculators for 3D print cost, filament length, selling price and clay shrinkage, with no sign-up |
+| [Vectra Games](https://vectragames.com/) | Play 12+ free 3D WebGL browser driving, physics sandbox and arcade games instantly on desktop or mobile with no sign-up and nothing to install |
 
 ## Related Lists
 
