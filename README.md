@@ -2,17 +2,17 @@
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-blue.svg)](https://github.com/amardeeplakshkar/awesome-no-signup-tools/pulls)
 [![License: CC0](https://img.shields.io/badge/license-CC0-lightgrey.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
-[![Entries](https://img.shields.io/badge/entries-201)]()
+[![Entries](https://img.shields.io/badge/entries-202)]()
 
-> No sign-up tools: 201 tools you can use instantly - no account, no sign-up, no credit card. Entries verified before listing, one line each.
+> No sign-up tools: 202 tools you can use instantly - no account, no sign-up, no credit card. Entries verified before listing, one line each.
 
 ## Why This List
-Everyone hates creating an account just to convert a file or remove a background. This list collects 201 free browser tools that work the moment you open them - no account, no sign-up, no credit card - covering photo editing, file conversion and everyday utilities. Each entry is verified to work without signing up before it is listed.
+Everyone hates creating an account just to convert a file or remove a background. This list collects 202 free browser tools that work the moment you open them - no account, no sign-up, no credit card - covering photo editing, file conversion and everyday utilities. Each entry is verified to work without signing up before it is listed.
 
 ## Contents
 - [Edit and Create](#edit-and-create) (39)
 - [Convert and Fix](#convert-and-fix) (26)
-- [Quick Utilities](#quick-utilities) (136)
+- [Quick Utilities](#quick-utilities) (137)
 - [Related Lists](#related-lists)
 - [Contributing](#contributing)
 - [License](#license)
@@ -190,7 +190,7 @@ Everyone hates creating an account just to convert a file or remove a background
 | [PokerEFX](https://pokerefx.com/en/) | Free tournament poker study tools: preflop and push/fold charts, hand simulator, replayer, and equity, ICM and pot odds calculators, no sign-up, no real-money play |
 | [Filz Online File Uploader](https://filz.io/file-upload) | Upload files or folders and get a shareable link, with up to 50 MB total for guests and links that expire after 72 hours |
 | [Stripe Fee Calculator](https://plandalf.com/tools/stripe-fee-calculator) | Shows the Stripe fee and effective rate for a payment, or what to charge to receive a set amount, in six regions |
-| [Gravel Calculator](https://gravel-calculator-six.vercel.app/) | Work out gravel in cubic yards, US tons and 0.5 cu ft bags from area and depth, free with no sign-up |
+
 | [Order Check](https://lz020316.github.io/order-check/) | Compare order and shipment CSV files by SKU, combine split shipments and export the discrepancies without uploading your files |
 | [True Cost Calculator](https://isitworthbuying.org/tools/true-cost-calculator/) | Compare sticker price, shipping, checkout upsells, annual fees, return-shipping risk, and 3-year ownership costs against retail alternatives in the browser, no sign-up |
 | [robbi.work](https://robbi.work) | Search jobs in 15 countries without an account, with links to the original ads |
@@ -231,7 +231,7 @@ Everyone hates creating an account just to convert a file or remove a background
 | [EasyTester](https://easytester.org/) | Test game controller buttons, sticks, triggers, vibration, and stick drift, plus sound, screens, and mice, free in the browser with no sign-up |
 | [AI Agency Cost Calculator](https://aiagencysearch.com/ai-agency-cost-calculator) | Estimate what an AI agency project costs from its hours, using hourly rates 95 agencies entered on their own listings, no sign-up |
 | [LinkedIn Post Preview by Quuu](https://quuu.co/tools/linkedin-post-preview) | Paste a draft to see roughly how it looks on LinkedIn, X, Facebook and Bluesky, with character counts. The draft stays in your browser. |
-
+| [Gravel Calculator](https://gravel-calculator-six.vercel.app/) | Work out gravel in cubic yards, US tons and 0.5 cu ft bags from area and depth, free with no sign-up |
 ## Related Lists
 
 - [awesome-free-dev-tools](https://github.com/amardeeplakshkar/awesome-free-dev-tools) - 94 free developer tools, no credit card required
