@@ -136,6 +136,7 @@ Everyone hates creating an account just to convert a file or remove a background
 | [AllOnDevice](https://allondevice.app/) | 512 free browser tools for PDFs, images, text and data that run entirely on your device - no sign-up, no uploads, no watermarks |
 | [eBay Fee Calculator](https://ebay-fee-calculator-xi.vercel.app/) | Free eBay fee calculator: final value fee by category on item plus shipping, profit after cost, with Shopify, Poshmark and Mercari calculators included. No sign-up. |
 | [TossFox](https://tossfox.com/) | Scan a QR code to send files, folders or text between two open browsers without an account |
+| [Clipboard Share](https://www.clipboardapp.org/en/) | Share text and files between a phone and a PC in the browser with no account; devices on the same network land in the same space, others join with a room link or QR code |
 | [EU EPR Cost Calculator](https://eu-epr-cost-calculator-azure.vercel.app/) | Compare EU packaging EPR registration and eco-fee costs by country, no sign-up |
 | [US Soccer Coaching License Pathway](https://soccer-coaching-license-two.vercel.app/) | Free guide to US soccer coaching licenses from Grassroots to Pro, with requirements, course lengths, real fees and a pathway finder tool. |
 | [HYROX Training Plan Generator](https://hyrox-training-plan-sepia.vercel.app/) | Free HYROX training plan generator building four, eight or twelve week plans by level and training days, with a finish time estimator. |
@@ -235,6 +236,8 @@ Everyone hates creating an account just to convert a file or remove a background
 | [Gravel Calculator](https://gravel-calculator-six.vercel.app/) | Work out gravel in cubic yards, US tons and 0.5 cu ft bags from area and depth, free with no sign-up |
 | [Veselo Free Tools](https://veselo.ai) | 106 free browser tools for photos, video, audio, PDFs, text and developers, no sign-up, no watermark, browser-side tools unlimited and server tools up to 50 runs a day |
 | [Myriapath Moon Sign Calculator](https://myriapath.com/tools/moon-sign-calculator/) | Work out your sun, moon and rising signs from birth date, time and place, calculated on your device with no sign-up |
+| [Cross Stitch Fabric Calculator (Pixelnit)](https://pixelnit.com/cross-stitch-fabric-calculator) | Calculate cut fabric size with margins for Aida (11-22 ct) and Linen/Evenweave (25-40 ct over 1 or 2), with a visual diagram and needle guide, free with no sign-up |
+
 ## Related Lists
 
 - [awesome-free-dev-tools](https://github.com/amardeeplakshkar/awesome-free-dev-tools) - 94 free developer tools, no credit card required
