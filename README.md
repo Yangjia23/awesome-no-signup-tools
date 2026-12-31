@@ -2,17 +2,17 @@
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-blue.svg)](https://github.com/amardeeplakshkar/awesome-no-signup-tools/pulls)
 [![License: CC0](https://img.shields.io/badge/license-CC0-lightgrey.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
-[![Entries](https://img.shields.io/badge/entries-210)]()
+[![Entries](https://img.shields.io/badge/entries-211)]()
 
-> No sign-up tools: 210 tools you can use instantly - no account, no sign-up, no credit card. Entries verified before listing, one line each.
+> No sign-up tools: 211 tools you can use instantly - no account, no sign-up, no credit card. Entries verified before listing, one line each.
 
 ## Why This List
-Everyone hates creating an account just to convert a file or remove a background. This list collects 210 free browser tools that work the moment you open them - no account, no sign-up, no credit card - covering photo editing, file conversion and everyday utilities. Each entry is verified to work without signing up before it is listed.
+Everyone hates creating an account just to convert a file or remove a background. This list collects 211 free browser tools that work the moment you open them - no account, no sign-up, no credit card - covering photo editing, file conversion and everyday utilities. Each entry is verified to work without signing up before it is listed.
 
 ## Contents
 - [Edit and Create](#edit-and-create) (43)
 - [Convert and Fix](#convert-and-fix) (26)
-- [Quick Utilities](#quick-utilities) (141)
+- [Quick Utilities](#quick-utilities) (142)
 - [Related Lists](#related-lists)
 - [Contributing](#contributing)
 - [License](#license)
@@ -239,7 +239,8 @@ Everyone hates creating an account just to convert a file or remove a background
 | [Gravel Calculator](https://gravel-calculator-six.vercel.app/) | Work out gravel in cubic yards, US tons and 0.5 cu ft bags from area and depth, free with no sign-up |
 | [Veselo Free Tools](https://veselo.ai) | 106 free browser tools for photos, video, audio, PDFs, text and developers, no sign-up, no watermark, browser-side tools unlimited and server tools up to 50 runs a day |
 | [Myriapath Moon Sign Calculator](https://myriapath.com/tools/moon-sign-calculator/) | Work out your sun, moon and rising signs from birth date, time and place, calculated on your device with no sign-up |
-| [Cross Stitch Fabric Calculator (Pixelnit)](https://pixelnit.com/cross-stitch-fabric-calculator) | Calculate cut fabric size with margins for Aida (11-22 ct) and Linen/Evenweave (25-40 ct over 1 or 2), with a visual diagram and needle guide, free with no sign-up |
+| [Cross Stitch Fabric Calculator (Pixelnit)](https://pixelnit.com/cross-stitch-fabric-calculator) | Calculate cut fabric size with margins for Aida (11-22 ct) and Linen/Evenweave (25-40 ct over 1 or 2), with a visual diagram and needle guide, free with no sign-up | 
+| [Is my site down? (BizGoat)](https://bizgoat.io/tools/is-my-site-down) | Check if a website is down for everyone or just you, with response time and the error if it fails, no account |
 
 ## Related Lists
 
