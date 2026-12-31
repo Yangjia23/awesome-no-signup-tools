@@ -242,6 +242,7 @@ Everyone hates creating an account just to convert a file or remove a background
 | [Myriapath Moon Sign Calculator](https://myriapath.com/tools/moon-sign-calculator/) | Work out your sun, moon and rising signs from birth date, time and place, calculated on your device with no sign-up |
 | [Cross Stitch Fabric Calculator (Pixelnit)](https://pixelnit.com/cross-stitch-fabric-calculator) | Calculate cut fabric size with margins for Aida (11-22 ct) and Linen/Evenweave (25-40 ct over 1 or 2), with a visual diagram and needle guide, free with no sign-up | 
 | [Is my site down? (BizGoat)](https://bizgoat.io/tools/is-my-site-down) | Check if a website is down for everyone or just you, with response time and the error if it fails, no account |
+| [MartLLM AI Cost Calculator](https://martllm.com/cost-calculator?ref=agent:no-signup-tools) | Work out what AI video, image, music or voice generation costs through an API: pick the model, resolution, length and number of clips and see the total at today's price, in the browser with no sign-up |
 
 ## Related Lists
 
