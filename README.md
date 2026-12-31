@@ -234,6 +234,8 @@ Everyone hates creating an account just to convert a file or remove a background
 | [LinkedIn Post Preview by Quuu](https://quuu.co/tools/linkedin-post-preview) | Paste a draft to see roughly how it looks on LinkedIn, X, Facebook and Bluesky, with character counts. The draft stays in your browser. |
 | [Gravel Calculator](https://gravel-calculator-six.vercel.app/) | Work out gravel in cubic yards, US tons and 0.5 cu ft bags from area and depth, free with no sign-up |
 | [Veselo Free Tools](https://veselo.ai) | 106 free browser tools for photos, video, audio, PDFs, text and developers, no sign-up, no watermark, browser-side tools unlimited and server tools up to 50 runs a day |
+| [Cross Stitch Fabric Calculator (Pixelnit)](https://pixelnit.com/cross-stitch-fabric-calculator) | Calculate cut fabric size with margins for Aida (11-22 ct) and Linen/Evenweave (25-40 ct over 1 or 2), with a visual diagram and needle guide, free with no sign-up |
+
 ## Related Lists
 
 - [awesome-free-dev-tools](https://github.com/amardeeplakshkar/awesome-free-dev-tools) - 94 free developer tools, no credit card required
