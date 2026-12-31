@@ -2,15 +2,15 @@
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-blue.svg)](https://github.com/amardeeplakshkar/awesome-no-signup-tools/pulls)
 [![License: CC0](https://img.shields.io/badge/license-CC0-lightgrey.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
-[![Entries](https://img.shields.io/badge/entries-211)]()
+[![Entries](https://img.shields.io/badge/entries-212)]()
 
-> No sign-up tools: 211 tools you can use instantly - no account, no sign-up, no credit card. Entries verified before listing, one line each.
+> No sign-up tools: 212 tools you can use instantly - no account, no sign-up, no credit card. Entries verified before listing, one line each.
 
 ## Why This List
-Everyone hates creating an account just to convert a file or remove a background. This list collects 211 free browser tools that work the moment you open them - no account, no sign-up, no credit card - covering photo editing, file conversion and everyday utilities. Each entry is verified to work without signing up before it is listed.
+Everyone hates creating an account just to convert a file or remove a background. This list collects 212 free browser tools that work the moment you open them - no account, no sign-up, no credit card - covering photo editing, file conversion and everyday utilities. Each entry is verified to work without signing up before it is listed.
 
 ## Contents
-- [Edit and Create](#edit-and-create) (43)
+- [Edit and Create](#edit-and-create) (44)
 - [Convert and Fix](#convert-and-fix) (26)
 - [Quick Utilities](#quick-utilities) (142)
 - [Related Lists](#related-lists)
@@ -63,6 +63,7 @@ Everyone hates creating an account just to convert a file or remove a background
 | [LobbyClip photo layout](https://www.lobbyclip.com/#studio) | Combine two photos into a free branded PNG locally in your browser, without an account or credits; separate AI video generation is paid |
 | [PayAppCheck](https://payappcheck.com/tools/g703-checker) | Fill in a US construction pay application (G702/G703-style) in the browser, get the retainage and totals worked out, and download it as a PDF or Excel file, no account
 | [ThumbGlance](https://thumbglance.com) | Preview a YouTube thumbnail in six layouts, resize or crop it to 1280x720 and pixelate parts, all locally in the browser with no account or upload | |
+| [PaperKit](https://www.trypaperkit.com/) | 31 free PDF and photo tools that run in your browser - merge, split, compress, sign and OCR PDFs, no account, no watermark, no daily limit |
 
 ## Convert and Fix
 | Tool | What it does |
