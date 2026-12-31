@@ -60,6 +60,7 @@ Everyone hates creating an account just to convert a file or remove a background
 | [frameyeet](https://frameyeet.com) | Turn a long gameplay recording or travel vlog into 9:16 shorts in your browser, no upload, no sign-up and no watermark |
 | [Trip Globe](https://esim.feivora.com/en/globe/) | Turn a typed route, geotagged photos or a boarding pass barcode into a 3D globe of your trip and save it as a vertical video, free with no sign-up, photos stay in the browser |
 | [Rescroll Remove Person from Photo](https://www.rescroll.ai/tools/remove-person-from-photo) | Brush over a person in a photo and an open inpainting model fills in the background on your device, free with no sign-up, no watermark and no daily limit |
+| [LobbyClip photo layout](https://www.lobbyclip.com/#studio) | Combine two photos into a free branded PNG locally in your browser, without an account or credits; separate AI video generation is paid |
 | [PayAppCheck](https://payappcheck.com/tools/g703-checker) | Fill in a US construction pay application (G702/G703-style) in the browser, get the retainage and totals worked out, and download it as a PDF or Excel file, no account |
 
 ## Convert and Fix
