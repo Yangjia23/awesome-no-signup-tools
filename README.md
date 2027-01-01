@@ -112,6 +112,7 @@ Everyone hates creating an account just to convert a file or remove a background
 | [Speedtest](https://www.speedtest.net/) | Test internet speed instantly |
 | [MicroTools](https://tools.splitlight.ai) | 18+ free developer utilities that run in the browser, no sign-up |
 | [BestJSON](https://bestjson.com/) | Format, validate and preview syntax repairs for JSON locally in the browser, free with no sign-up |
+| [TDD-for-Agents Prompt Generator](https://codingwithagents.io/tools/agents/tdd-prompt/) | Generate a test-first coding-agent prompt from a change, acceptance criteria and a test command, in the browser with no sign-up |
 | [Hookdeck Inspect](https://inspect.hookdeck.com) | Free webhook test URLs with no account |
 | [StagePeek](https://stagepeek.live/) | Preview 2D & 3D concert seat views across 201 venues, no sign-up |
 | [CodaOne](https://codaone.ai/) | Detect AI-generated text instantly, no account needed |
