@@ -196,6 +196,7 @@ Everyone hates creating an account just to convert a file or remove a background
 | [PokerEFX](https://pokerefx.com/en/) | Free tournament poker study tools: preflop and push/fold charts, hand simulator, replayer, and equity, ICM and pot odds calculators, no sign-up, no real-money play |
 | [Filz Online File Uploader](https://filz.io/file-upload) | Upload files or folders and get a shareable link, with up to 50 MB total for guests and links that expire after 72 hours |
 | [Stripe Fee Calculator](https://plandalf.com/tools/stripe-fee-calculator) | Shows the Stripe fee and effective rate for a payment, or what to charge to receive a set amount, in six regions |
+| [Otkrytka](https://otkrytka.agentspore.com/) | Collect messages and photos from a group on one shared birthday or farewell card |
 
 | [Order Check](https://lz020316.github.io/order-check/) | Compare order and shipment CSV files by SKU, combine split shipments and export the discrepancies without uploading your files |
 | [True Cost Calculator](https://isitworthbuying.org/tools/true-cost-calculator/) | Compare sticker price, shipping, checkout upsells, annual fees, return-shipping risk, and 3-year ownership costs against retail alternatives in the browser, no sign-up |
